@@ -1,5 +1,5 @@
 *MooColorPicker* is a simple MooTools plugin for choosing a color from a list of square boxes.
-MooTools Forge page: http://www.mootools.net/forge/p/moocolorpicker
+MooTools Forge page: :http://www.mootools.net/forge/p/moocolorpicker:
 
 !http://www.mootools.net/forge/uploads/screenshots/278/1440/59ef03dc30d3a34113ba4054356ed250.png!
 
