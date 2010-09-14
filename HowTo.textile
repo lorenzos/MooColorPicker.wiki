@@ -1,4 +1,4 @@
-Examples rules! See also [[Docs]].
+Examples rules! See also *[[Docs]]*.
 
 *JS sample:*
 
