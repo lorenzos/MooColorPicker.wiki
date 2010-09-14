@@ -2,6 +2,6 @@
 
 !http://www.mootools.net/forge/uploads/screenshots/278/1440/59ef03dc30d3a34113ba4054356ed250.png!
 
-* *[[Demo]]*
+* "*Demo*":http://jsfiddle.net/MSPb7/5/
 * *[[HowTo]]*
 * *[[Docs]]*
