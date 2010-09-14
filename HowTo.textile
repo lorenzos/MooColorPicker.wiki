@@ -1,4 +1,4 @@
-Examples rules!
+Examples rules! See also [[Docs]].
 
 *JS sample:*
 
