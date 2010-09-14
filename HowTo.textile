@@ -33,7 +33,7 @@ bc.. 	div.moocolorcheckbox {
 		-moz-box-shadow: 1px 1px 5px #cccccc;
 		overflow: hidden; }
 
-bc. 	div.moocolorcheckbox_selected {
+	div.moocolorcheckbox_selected {
 		width: 32px;
 		height: 32px;
 		margin: 0px 2px 0px 0px;
